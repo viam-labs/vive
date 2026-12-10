@@ -215,6 +215,8 @@ func newTeleopService(ctx context.Context, deps resource.Dependencies, rawConf r
 	if err != nil {
 		return nil, err
 	}
+	logger.Warn("viam:vive:teleop is deprecated and will be removed in a future release; " +
+		"use viam:teleop:clutch from the teleop module (https://github.com/viam-modules/teleop) instead")
 	return NewTeleopService(ctx, deps, rawConf.ResourceName(), conf, logger)
 
 }

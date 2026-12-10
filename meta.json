@@ -15,7 +15,7 @@
       "api": "rdk:service:generic",
       "model": "viam:vive:teleop",
       "markdown_link": "README.md#configure-teleop-service",
-      "short_description": "VR arm teleop service with dual-hand support"
+      "short_description": "DEPRECATED: use viam:teleop:clutch from the teleop module. VR arm teleop service"
     },
     {
       "api": "rdk:component:sensor",

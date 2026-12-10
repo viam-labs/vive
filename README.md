@@ -66,6 +66,8 @@ Returns:
 
 ## Configure teleop service
 
+> **Deprecated.** `viam:vive:teleop` will be removed in a future release. Use `viam:teleop:clutch` from the [teleop module](https://github.com/viam-modules/teleop) for arm teleop instead.
+
 ```jsonc
 {
   // default: 90 — polling rate in Hz
